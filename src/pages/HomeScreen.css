@@ -1,0 +1,226 @@
+.home-screen {
+  padding: 1.5rem;
+  padding-top: max(2rem, env(safe-area-inset-top));
+  overflow-y: auto;
+  height: 100dvh;
+  background-color: #fff;
+}
+
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.location-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--color-bg-light);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+/* Weather Widget */
+.weather-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.weather-main {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.weather-temp {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1;
+  margin: 0.5rem 0;
+}
+
+.weather-desc {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.weather-stats {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  background-color: var(--color-bg-light);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.5rem;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-val {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: var(--color-text-primary);
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: #9CA3AF;
+  margin-top: 0.25rem;
+}
+
+/* Banner */
+.ai-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, var(--color-brand-light), var(--color-brand-primary));
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 2rem;
+}
+
+.ai-icon-bg {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-text {
+  flex-grow: 1;
+  margin-left: 1rem;
+  color: white;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+/* Sections */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.btn-text {
+  background: none;
+  border: none;
+  color: var(--color-brand-primary);
+  font-weight: 500;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+/* Horizontal Scroll for Cards */
+.horizontal-scroll {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  margin-bottom: 2rem;
+  scrollbar-width: none; /* Firefox */
+}
+.horizontal-scroll::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
+.field-card {
+  min-width: 160px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.field-image-placeholder {
+  height: 120px;
+  background-color: var(--color-brand-light);
+  border-radius: var(--radius-md);
+  padding: 0.75rem;
+  position: relative;
+  /* Add a gradient or map-like texture mock */
+  background-image: linear-gradient(120deg, var(--color-brand-secondary) 0%, var(--color-brand-primary) 100%);
+  margin-bottom: 0.75rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 700;
+  background-color: white;
+}
+
+.badge-success { color: var(--color-brand-primary); }
+.badge-warning { color: var(--color-warning); background-color: #fff; }
+
+.field-info h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.field-info p {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+/* Task List */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  background-color: var(--color-bg-light);
+  border-radius: var(--radius-md);
+  gap: 1rem;
+}
+
+.task-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(76, 175, 80, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.task-title {
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.task-time {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
