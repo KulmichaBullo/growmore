@@ -12,12 +12,12 @@ export function TrackerPanel({ isTracking, onStart, onStop, onCancel, pointCount
   if (!isTracking) {
     return (
       <div className="tracking-panel-container animate-slide-up">
-        <div className="glass-panel" style={{ padding: '1.5rem', textAlign: 'center' }}>
-          <h2 className="h3" style={{ marginBottom: '1rem' }}>Map New Parcel</h2>
-          <p className="text-body" style={{ marginBottom: '1.5rem' }}>
+        <div className="glass-panel panel-content panel-content-center">
+          <h2 className="h3">Map New Parcel</h2>
+          <p className="text-body" style={{ marginBottom: '0.5rem' }}>
             Walk around the perimeter of your land to record its boundaries.
           </p>
-          <button className="btn btn-primary" style={{ width: '100%' }} onClick={onStart}>
+          <button className="btn btn-primary w-full" onClick={onStart}>
             <Play size={20} />
             Start Mapping
           </button>
@@ -28,15 +28,15 @@ export function TrackerPanel({ isTracking, onStart, onStop, onCancel, pointCount
 
   return (
     <div className="tracking-panel-container animate-slide-up">
-      <div className="glass-panel" style={{ padding: '1.5rem' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
+      <div className="glass-panel panel-content">
+        <div className="flex-between">
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--color-brand-primary)' }}>
+            <div className="flex-center" style={{ color: 'var(--color-brand-primary)' }}>
               <div className="animate-pulse-glow" style={{ width: '10px', height: '10px', backgroundColor: 'var(--color-error)', borderRadius: '50%' }}></div>
               <span className="font-semibold">Tracking Active</span>
             </div>
-            <p className="text-small" style={{ marginTop: '0.5rem' }}>
-              <MapPin size={14} style={{ display: 'inline', marginRight: '4px' }} />
+            <p className="text-small flex-center" style={{ marginTop: '0.5rem' }}>
+              <MapPin size={14} />
               {pointCount} points recorded
             </p>
           </div>
@@ -47,8 +47,8 @@ export function TrackerPanel({ isTracking, onStart, onStop, onCancel, pointCount
         </div>
 
         <button 
-          className="btn btn-primary" 
-          style={{ width: '100%', backgroundColor: 'var(--color-warning)' }} 
+          className="btn btn-primary w-full" 
+          style={{ backgroundColor: 'var(--color-warning)' }} 
           onClick={onStop}
         >
           <Square size={20} />

@@ -38,7 +38,7 @@ function App() {
 
   return (
     <div className="app-container">
-      <header className="top-bar glass-panel" style={{ margin: '1rem', padding: '1rem 1.5rem', width: 'calc(100% - 2rem)', position: 'absolute', top: 0, zIndex: 1000 }}>
+      <header className="top-bar-container glass-panel">
         <div className="header-title">
           <Leaf color="var(--color-brand-primary)" size={24} />
           Growmore
@@ -55,7 +55,7 @@ function App() {
         
         {/* If we're tracking, the list shouldn't be fully covering the map */}
         {!isTracking && (
-          <div style={{ position: 'absolute', top: '5rem', left: '1rem', right: '1rem', zIndex: 1000 }}>
+          <div className="parcel-list-container">
             <ParcelList parcels={parcels} />
           </div>
         )}

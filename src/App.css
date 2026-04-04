@@ -1,8 +1,8 @@
-/* App.css is mostly removed in favor of index.css for global styling */
+/* App.css */
 .app-container {
   display: flex;
   flex-direction: column;
-  height: 100vh;
+  height: 100dvh;
   width: 100vw;
   position: relative;
   overflow: hidden;
@@ -14,13 +14,13 @@
   height: 100%;
 }
 
-.top-bar {
+.top-bar-container {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
+  top: 1rem;
+  left: 1rem;
+  right: 1rem;
   z-index: 1000; /* Above Leaflet map */
-  padding: 1rem;
+  padding: 1rem 1.5rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -35,13 +35,91 @@
   font-size: 1.25rem;
 }
 
-/* Tracking panel constraints for bottom layout */
+.parcel-list-container {
+  position: absolute;
+  top: 5rem;
+  left: 1rem;
+  right: 1rem;
+  z-index: 1000;
+}
+
 .tracking-panel-container {
   position: absolute;
-  bottom: 2rem;
+  bottom: calc(max(1rem, env(safe-area-inset-bottom)));
+  margin-bottom: 1rem;
   left: 50%;
   transform: translateX(-50%);
   width: calc(100% - 2rem);
-  max-width: 400px;
   z-index: 1000;
+}
+
+/* Shared Utility for components */
+.panel-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.panel-content-center {
+  text-align: center;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Tablet & Desktop Layout */
+@media (min-width: 768px) {
+  .top-bar-container {
+    width: 350px;
+    right: auto;
+  }
+  
+  .parcel-list-container {
+    width: 350px;
+    right: auto;
+    top: 5.5rem;
+  }
+  
+  .tracking-panel-container {
+    left: 1rem;
+    transform: none;
+    width: 350px;
+  }
+
+  .parcel-list-scroll {
+    max-height: calc(100vh - 8rem);
+  }
+}
+
+.parcel-card {
+  padding: 1rem;
+  background-color: var(--color-bg-light);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--glass-border);
+  transition: all 0.2s ease;
+}
+
+.parcel-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.parcel-list-scroll {
+  /* Give it dynamic height leaving room for tracker panel and top bar */
+  max-height: calc(100dvh - 200px - max(2rem, env(safe-area-inset-bottom))); 
+  overflow-y: auto;
 }
